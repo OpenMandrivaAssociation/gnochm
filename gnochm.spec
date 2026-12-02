@@ -1,7 +1,7 @@
 Summary:	A chm file viewer for gnome
 Name:		gnochm
 Version:	0.9.11
-Release:	10
+Release:	11
 License:	GPLv2+
 Group:		Graphical desktop/GNOME
 Url:		https://gnochm.sourceforge.net/
