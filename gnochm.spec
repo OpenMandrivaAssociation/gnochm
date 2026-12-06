@@ -63,9 +63,9 @@ A CHM file viewer for Gnome. Features are:
 
 %prep
 %setup -q
-%patch0 -p0 -b .makefile
-%patch1 -p0 -b .makefile
-%patch2 -p0 -b .desktop
+%patch 0 -p0 -b .makefile
+%patch 1 -p0 -b .makefile
+%patch 2 -p0 -b .desktop
 
 %build
 NOCONFIGURE=yes gnome-autogen.sh
